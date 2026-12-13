@@ -1,0 +1,33 @@
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 320px;
+}
+
+.feedback-form input {
+  width: 360px;
+  height: 40px;
+  margin-top: 8px;
+}
+
+.feedback-form textarea {
+  display: flex;
+  margin-top: 8px;
+  width: 360px;
+  height: 80px;
+}
+
+.feedback-form button {
+  width: 95px;
+  height: 40px;
+  padding: 8px 16px;
+
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 8px;
+
+  color: #fff;
+  background: #4e75ff;
+}

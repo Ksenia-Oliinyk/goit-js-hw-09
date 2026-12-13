@@ -78,6 +78,7 @@ const containerImage = images.map(image => {
   const link = document.createElement('a');
   link.classList.add('gallery-link');
   link.href = image.original;
+  link.dataset.description = image.description;
 
   const img = document.createElement('img');
   img.classList.add('gallery-image');
